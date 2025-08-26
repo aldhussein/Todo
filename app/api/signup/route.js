@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { connect } from "@/dbConfig";
-import User from "@/models/userModel";
+import { connect } from "../../../dbConfig/index";
+import User from "../../../models/userModel.js";
 import bcryptjs from "bcryptjs";
 import jwt from "jsonwebtoken";
 import mongoose from "mongoose";
